@@ -24,13 +24,15 @@ Expense Tracker makes a monthly financial position readable in five seconds: tot
 
 ## Screens
 
+![Expense Tracker screens: dashboard, transactions, and analytics](assets/screens.svg)
+
 - **Dashboard:** total balance across bank, cash, savings, and freelance accounts, the budget ring with alert state, and recent transactions.
 - **Transactions:** the full month with search and category filters, swipe to delete, recurring commitments, and a validated add expense flow.
 - **Analytics:** where money goes by category, how spending trends over six months, budget health per category, and written insights.
 - **Goals:** laptop fund, emergency fund, and studio setup goals with funded percentages and days remaining.
 - **Settings:** theme, currency, income, budget, and alert preferences.
 
-Screenshots will be added from a device build. Screen descriptions above reflect the implemented interface exactly; no placeholder imagery is used.
+Screen designs above reflect the implemented interface: dashboard, list, and analytics flows in the app's dark design system.
 
 ## Architecture
 
