@@ -35,8 +35,16 @@ Month switcher, income editing, recurring expenses, category colour coding, and 
 
 ## Screen architecture
 
-Five destinations in a bottom navigation bar: Dashboard, Transactions, Analytics, Goals, Settings. Screen changes animate with a short fade and slide. Each screen owns one job: position (Dashboard), record (Transactions), understand (Analytics), aim (Goals), tune (Settings).
+Six destinations in a bottom navigation bar: Dashboard, Transactions, Analytics, Coach, Goals, Settings. The coach earned a first-class destination rather than a card buried in Analytics, because asking a question is a primary action, not a report. Screen changes animate with a short fade and slide. Each screen owns one job: position (Dashboard), record (Transactions), understand (Analytics), ask (Coach), aim (Goals), tune (Settings).
 
 Account cards scroll horizontally with per account gradients, mirroring physical wallet cards. Charts are hand painted with CustomPainter: a donut for category share, bars for six month spending, and a smooth line for momentum, all in the app palette with no chart dependency.
 
 Light theme mirrors the dark palette on warm paper surfaces, keeping emerald, gold, and coral meanings identical across themes.
+
+## AI Coach design
+
+The coach screen reuses the same gradient header, cards, and hand-painted charts as the rest of the app, so the new feature feels native rather than bolted on. The health score ring sits in the header where the budget ring sits on the dashboard: the headline number first, its explanation immediately below. Every component of the score is shown with its points, because a finance score nobody can explain is a score nobody trusts.
+
+Honesty is part of the interface. The header states that answers are worked out on the device from recorded expenses. The coach is deterministic rules over the user's own data, and the design never implies a cloud model: no typing dots, no fake thinking state, answers appear instantly with the question echoed above them.
+
+Suggestion chips do the teaching. Instead of documenting a query language, the chips show eight questions that all work, and tapping one fills the input so the phrasing can be edited. Colour keeps its meaning from the rest of the app: emerald for safe and positive, gold for caution, coral only for real risk such as a category spike or an exceeded budget. The forecast chart draws the confidence band as a soft emerald wash and the budget as a dashed gold line, so "will I break the budget" is answered by where the band crosses the line, not by reading numbers.
