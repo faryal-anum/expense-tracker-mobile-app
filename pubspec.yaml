@@ -1,7 +1,7 @@
 name: expense_tracker_mobile_app
-description: A Flutter expense tracker with monthly budgets, category breakdowns, budget alerts, and savings insights.
+description: A Flutter expense tracker with an on-device AI coach, monthly budgets, category breakdowns, budget alerts, forecasts, and savings insights.
 publish_to: "none"
-version: 1.0.0+1
+version: 1.1.0+2
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
