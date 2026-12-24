@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'screens/analytics_screen.dart';
+import 'screens/coach_screen.dart';
 import 'screens/dashboard_screen.dart';
 import 'screens/goals_screen.dart';
 import 'screens/settings_screen.dart';
@@ -71,6 +72,7 @@ class _HomeShellState extends State<_HomeShell> {
       ),
       TransactionsScreen(store: widget.store),
       AnalyticsScreen(store: widget.store),
+      CoachScreen(store: widget.store),
       GoalsScreen(store: widget.store),
       SettingsScreen(
         store: widget.store,
@@ -111,6 +113,11 @@ class _HomeShellState extends State<_HomeShell> {
             icon: Icon(Icons.insights_outlined),
             selectedIcon: Icon(Icons.insights),
             label: 'Analytics',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.psychology_outlined),
+            selectedIcon: Icon(Icons.psychology),
+            label: 'Coach',
           ),
           NavigationDestination(
             icon: Icon(Icons.flag_outlined),
